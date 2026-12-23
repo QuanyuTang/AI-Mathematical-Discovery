@@ -27,12 +27,12 @@ The draft uses the reserved midpoint. The obvious fix makes two inputs collide. 
 ## From a lower bound to a new question
 
 **Erdős #451 · Consecutive integers free of certain prime factors**  
-With Wouter van Doorn · Accepted by the *Journal of Number Theory*
+With Wouter van Doorn · Published online in the [*Journal of Number Theory* 294 (2027), 248–255](https://doi.org/10.1016/j.jnt.2026.10.006)
 
 Let $n_k$ be the least integer $n>2k$ for which none of $n-k,\ldots,n-1$ has a prime factor strictly between $k$ and $2k$. We proved that, for all sufficiently large $k$,
 
 $$
-n_k > \exp\!\left(\frac{(\log k)^2}{20\log\log k}\right).
+n_k > \exp\left(\frac{(\log k)^2}{20\log\log k}\right).
 $$
 
 ChatGPT 5.5 Pro suggested the key use of Konyagin’s method. We wrote the paper independently. Aristotle produced the Lean formalizations, which rely on an external theorem about primes in short intervals.
@@ -46,7 +46,7 @@ ChatGPT 5.5 Pro suggested the key use of Konyagin’s method. We wrote the paper
 | Result | How AI contributed | Record |
 | --- | --- | --- |
 | **Ashbaugh–Benguria conjecture** · With Yixin He and Yanyang Li, we proved that among bounded Lipschitz domains of fixed volume, the ball uniquely minimizes the reciprocal sum of the first $m$ nonzero Neumann eigenvalues in dimension $m$. | ChatGPT helped shape the argument in Section 2. We independently checked the proof and references. | [*Geometric and Functional Analysis* 36, 1735–1747 (2026)](https://doi.org/10.1007/s00039-026-00762-0) |
-| **Erdős #1217** · The divisibility-chain result appears as Theorem 1.6 of our joint work on primitive sets and von Mangoldt chains. | A GPT-5.4 Pro run produced the initial proof of this theorem. The paper describes the roles of the models and authors separately. | [Alexeev et al., preprint](https://arxiv.org/abs/2605.00301) |
+| **Erdős #1217** · In joint work with Boris Alexeev, Kevin Barreto, Yanyang Li, Jared Duker Lichtman, Liam Price, Jibran Iqbal Shah and Terence Tao, we proved the divisibility-chain conjecture (Theorem 1.6). | A GPT-5.4 Pro run produced the initial proof of this theorem. The paper describes the roles of the models and authors separately. | [Alexeev et al., preprint](https://arxiv.org/abs/2605.00301) |
 | **Strict Neumann Pólya inequality** · With Zuoqin Wang, for bounded simply connected planar Lipschitz domains. | ChatGPT assisted with technical arguments. Aristotle and Codex helped formalize the main theorem in Lean 4. | [Preprint](https://arxiv.org/abs/2612.14211) · [Lean source and audit](https://github.com/QuanyuTang/polya-neumann-simply-connected-formalization-Palomar-version-v2) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-09-000007&version=1) |
 | **Product form of the Lang–Waldschmidt conjecture** · With Lei Wu and Shenhao Xu, we give an explicit counterexample using eight pairs of integer polynomials. | GPT-6.2 Sol found the counterexample. Codex and Doubao assisted with the Lean 4 formalization of the main theorem and counterexample. | [Hexagon preprint and AI disclosure](https://hexagonmath.org/2612.01271v1) |
 
